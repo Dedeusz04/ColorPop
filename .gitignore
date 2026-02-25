@@ -1,0 +1,29 @@
+# Build output
+x64/
+Debug/
+Release/
+build/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.idb
+*.ipch
+*.pch
+*.suo
+*.user
+*.ncb
+*.sdf
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# Temp
+*.tmp
+*.bak
