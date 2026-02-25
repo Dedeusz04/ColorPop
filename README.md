@@ -49,4 +49,4 @@ Launch `Colorpop.exe`. Both DLL files must be in the same directory as the execu
 
 ## Documentation
 
-A detailed project report is included in the repository [Raport końcowy JA Bartosz Kępa.pdf].('Raport końcowy JA Bartosz Kępa.pdf'). It covers the theoretical background, full algorithm description, implementation details, performance benchmarks, and analysis of results.
+A detailed project report is included in the repository [Raport końcowy JA Bartosz Kępa.pdf].(Raport%końcowy%JA%Bartosz%Kępa.pdf). It covers the theoretical background, full algorithm description, implementation details, performance benchmarks, and analysis of results.
